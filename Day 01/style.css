@@ -1,0 +1,42 @@
+.outercontainer{
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+    background-color: antiquewhite;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+
+}
+.innercontainer{
+    max-width: 600px;
+    width: 100%;
+    box-sizing: border-box;
+    border-style: solid;
+    border-width: 1px;
+    padding: 16px;
+   
+    
+}
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+h2{
+    font-weight: lighter;  
+    border-bottom: 1px solid black;
+      padding-bottom: 10px;
+}
+
+span{
+    background-color: rgba(150, 160, 194, 0.87);
+}
+#status-msg{
+    text-align: center;
+    border-radius: 1px;
+    background-color: rgba(150, 160, 194, 0.87);
+    
+}
