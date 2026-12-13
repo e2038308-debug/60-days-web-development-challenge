@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width
     , initial-scale=1.0">
     <title>Frontend Study Tracker</title>
-    <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="container">
@@ -24,6 +24,6 @@
     <div class="butntheme"><p id="t2"> Active</p><button class="btns" id="btn2">Update status</button></div>
     </section>
      </div>
-     <script src="card.js" defer></script>
+     <script src="script.js" defer></script>
 </body>
 </html>
